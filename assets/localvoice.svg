@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t">
+  <title id="t">LocalVoice: Press Fn, speak, and it lands where you were typing.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0f1c24"/></linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.45"><stop offset="0" stop-color="#5eead4" stop-opacity="0.22"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="420" rx="22" fill="url(#bg)"/>
+  <rect width="1280" height="420" rx="22" fill="url(#glow)"/>
+  <text x="80" y="150" fill="#5eead4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="3">NATIVE macOS</text>
+  <text x="80" y="215" fill="#f3f4f6" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700">LocalVoice</text>
+  <text x="80" y="265" fill="#c9d1d9" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="24">Press Fn, speak, and it lands where you were typing.</text>
+  <text x="80" y="320" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">Swift · SwiftUI · AVFoundation · Deepgram Nova-3</text>
+  <g transform="translate(900,60)"><rect x="0" y="40" width="300" height="70" rx="35" fill="#0b0f17" stroke="#30363d" stroke-width="2"/>
+<circle cx="38" cy="75" r="10" fill="#f87171"/>
+<g fill="#5eead4"><rect x="62" y="66" width="5" height="18" rx="2"/><rect x="73" y="58" width="5" height="34" rx="2"/><rect x="84" y="52" width="5" height="46" rx="2"/><rect x="95" y="62" width="5" height="26" rx="2"/><rect x="106" y="56" width="5" height="38" rx="2"/><rect x="117" y="66" width="5" height="18" rx="2"/></g>
+<text x="138" y="82" fill="#e5e7eb" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="18">0:04 · recording</text>
+<rect x="0" y="140" width="300" height="150" rx="12" fill="#f9fafb"/><circle cx="20" cy="158" r="5" fill="#f87171"/><circle cx="36" cy="158" r="5" fill="#fbbf24"/><circle cx="52" cy="158" r="5" fill="#34d399"/>
+<text x="20" y="205" fill="#111827" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="16">Can we move standup to 11?</text>
+<rect x="20" y="220" width="2" height="22" fill="#2563eb"/>
+<rect x="170" y="250" width="114" height="28" rx="7" fill="#111827"/><text x="227" y="269" fill="#5eead4" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle">⌘V auto-paste</text></g>
+</svg>
