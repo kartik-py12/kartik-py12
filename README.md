@@ -15,9 +15,9 @@ I build AI products end to end: agents and voice bots, the workflow engines and 
 
 ## Featured projects
 
-<a href="https://github.com/kartik-py12/claude-watch"><img src="assets/wristline.svg" width="100%" alt="Wristline: Claude Code on your wrist"></a>
+<a href="https://github.com/kartik-py12/wristline"><img src="assets/wristline.svg" width="100%" alt="Wristline: Claude Code on your wrist"></a>
 
-**[Wristline](https://github.com/kartik-py12/claude-watch)** · A Wear OS app and a Mac bridge for following every Claude Code session from a Galaxy Watch. Approve or deny permission prompts, send prompts by voice, and switch between Claude accounts with usage rings for each. Pairing runs over an ECDH + AES-GCM link with a written protocol spec and shared test vectors. I use it every day.
+**[Wristline](https://github.com/kartik-py12/wristline)** · A Wear OS app and a Mac bridge for following every Claude Code session from a Galaxy Watch. Approve or deny permission prompts, send prompts by voice, and switch between Claude accounts with usage rings for each. Pairing runs over an ECDH + AES-GCM link with a written protocol spec and shared test vectors. I use it every day.
 
 <br>
 
