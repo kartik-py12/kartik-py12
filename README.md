@@ -39,6 +39,7 @@
 <!-- QUICK BADGES -->
 [![Portfolio](https://img.shields.io/badge/🌐_KARTIKPY.VERCEL.APP-0a0a0a?style=for-the-badge&logo=vercel&logoColor=00FFA2)](https://kartikpy.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/in%2Fkartik--py-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=00FFA2)](https://www.linkedin.com/in/kartik-py/)
+[![Work GitHub](https://img.shields.io/badge/WORK_GITHUB-kartik--kratya-0a0a0a?style=for-the-badge&logo=github&logoColor=00FFA2)](https://github.com/kartik-kratya)
 [![Twitter](https://img.shields.io/badge/@Kartik__py-0a0a0a?style=for-the-badge&logo=x&logoColor=00FFA2)](https://twitter.com/Kartik_py)
 [![Instagram](https://img.shields.io/badge/krtk.py-0a0a0a?style=for-the-badge&logo=instagram&logoColor=00FFA2)](https://www.instagram.com/krtk.py/)
 
@@ -500,6 +501,7 @@ M-06
 │   🐦  @Kartik_py           — x (twitter)            │
 │   📸  krtk.py              — instagram              │
 │   💻  github.com/kartik-py12  — you are here.       │
+│   🏢  github.com/kartik-kratya — work account       │
 │                                                     │
 └─────────────────────────────────────────────────────┘
 ```
