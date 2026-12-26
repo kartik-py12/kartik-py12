@@ -163,13 +163,13 @@ kartik@codechaos
 
 ## 🗡️ `> ls -la /missions/deployed`
 
-*Each mission is a system I architected from zero to production.*
+*Newest first. Each one is a system I designed and built end to end.*
 
 </div>
 
 <br>
 
-<!-- ═══════════════════════ MISSION 01: CODEVAULT ═══════════════════════ -->
+<!-- ═══════════════════════ MISSION 01: WRISTLINE ═══════════════════════ -->
 
 <table>
 <tr>
@@ -182,7 +182,7 @@ M-01
 </td>
 <td>
 
-### 🔐 [CodeVault](https://github.com/kartik-py12/CodeVault) — *Full-Spectrum Coding Workflow Platform*
+### ⌚ [Wristline](https://github.com/kartik-py12/claude-watch) — *Claude Code on your wrist*
 
 </td>
 <td width="120" align="right">
@@ -193,7 +193,132 @@ M-01
 </tr>
 </table>
 
-> **The big one.** A Chrome extension, web dashboard and event-driven Node.js backend that capture your LeetCode solutions, write AI notes with Gemini and commit them to GitHub.
+> **The newest one, used daily.** A Wear OS app and a Mac bridge to follow every Claude Code session from a Galaxy Watch: approve or deny permission prompts, send prompts by voice, and switch between several Claude accounts with usage rings for each.
+
+<details>
+<summary><b>⟩ <code>cat systems.log</code></b></summary>
+<br>
+
+| Capability | Implementation |
+|:-----------|:---------------|
+| **Encrypted pairing** | 8-digit code, ECDH P-256 handshake, HKDF keys, AES-256-GCM frames with strict counters |
+| **Sessions** | Live list, progress ring, activity feed, tile and "needs you" complication |
+| **Approvals** | Full-screen Allow / Deny; falls back to the terminal if the watch doesn't answer |
+| **Prompts** | Voice (Deepgram, proxied by the Mac), AI-suggested quick replies, typing |
+| **Several accounts** | One-tap switch for new sessions, 5-hour and weekly usage rings, alerts at 80 / 95 / 100% |
+| **Reliability** | Jittered reconnect, mDNS rediscovery, fail-safe hooks, shared crypto test vectors, CI builds the APK |
+
+`Kotlin · Compose for Wear OS · TypeScript · Node.js · WebSockets · Android Keystore · Deepgram`
+
+</details>
+
+<br>
+
+<!-- ═══════════════════════ MISSION 02: DELIVERY NDR RESCUE ═══════════════════════ -->
+
+<table>
+<tr>
+<td width="60">
+
+```
+M-02
+```
+
+</td>
+<td>
+
+### 📦 [Delivery NDR Rescue](https://github.com/kartik-py12/delivery-ndr-rescue) — *AI agent that rescues failed deliveries*
+
+</td>
+<td width="120" align="right">
+
+`// BUILT`
+
+</td>
+</tr>
+</table>
+
+> When a courier can't deliver a cash-on-delivery parcel, the agent reaches the customer on chat or a browser voice call in English, Hindi, Hinglish or Tamil, fixes the cause, and writes the change to the courier's system **exactly once** after a clear yes.
+
+<details>
+<summary><b>⟩ <code>cat systems.log</code></b></summary>
+<br>
+
+| Capability | Implementation |
+|:-----------|:---------------|
+| **One engine, two channels** | Chat and LiveKit voice share it; the model talks, code owns dates, slots and promises |
+| **Safe writes** | Read-back, explicit yes, idempotency keys, verification when a response is lost |
+| **Guard rails** | Refuses discounts it can't give, abuse handling in levels, STOP honoured |
+| **Ops console** | Live queue, take over / hand back, rescued %, time to resolve, ₹ per rescue |
+| **Evals** | 300+ scripted conversations scored on action, reply language and promises |
+
+`Next.js · TypeScript · PostgreSQL · LiveKit Agents (Python) · Deepgram · LLM`
+
+</details>
+
+<br>
+
+<!-- ═══════════════════════ MISSION 03: LOCALVOICE ═══════════════════════ -->
+
+<table>
+<tr>
+<td width="60">
+
+```
+M-03
+```
+
+</td>
+<td>
+
+### 🎙️ [LocalVoice](https://github.com/kartik-py12/LocalVoice) — *Native macOS dictation*
+
+</td>
+<td width="120" align="right">
+
+`// IN DAILY USE`
+
+</td>
+</tr>
+</table>
+
+> Press **Fn**, speak, and the transcript lands in whatever app you were using. Deepgram Nova-3 multilingual transcription, Keychain-stored key, local history, no third-party dependencies.
+
+<details>
+<summary><b>⟩ <code>cat systems.log</code></b></summary>
+<br>
+
+`Swift · SwiftUI · AppKit · AVFoundation · Keychain · Deepgram Nova-3`
+
+</details>
+
+<br>
+
+<!-- ═══════════════════════ MISSION 04: CODEVAULT ═══════════════════════ -->
+
+<table>
+<tr>
+<td width="60">
+
+```
+M-04
+```
+
+</td>
+<td>
+
+### 🔐 [CodeVault](https://github.com/kartik-py12/CodeVault) — *Full-Spectrum Coding Workflow Platform*
+
+</td>
+<td width="120" align="right">
+
+`// BUILT`
+
+</td>
+</tr>
+</table>
+
+> A Chrome extension, web dashboard and event-driven Node.js backend that capture your LeetCode solutions, write AI notes with Gemini and commit them to GitHub.
 
 <details>
 <summary><b>⟩ <code>cat mission_brief.log</code></b> — click to expand systems architecture</summary>
@@ -250,14 +375,14 @@ M-01
 
 <br>
 
-<!-- ═══════════════════════ MISSION 02: OCEANGUARD ═══════════════════════ -->
+<!-- ═══════════════════════ MISSION 05: OCEANGUARD ═══════════════════════ -->
 
 <table>
 <tr>
 <td width="60">
 
 ```
-M-02
+M-05
 ```
 
 </td>
@@ -268,7 +393,7 @@ M-02
 </td>
 <td width="100" align="right">
 
-`// DEPLOYED`
+`// BUILT`
 
 </td>
 </tr>
@@ -297,14 +422,14 @@ M-02
 
 <br>
 
-<!-- ═══════════════════════ MISSION 03: MOVIEMOOD ═══════════════════════ -->
+<!-- ═══════════════════════ MISSION 06: MOVIEMOOD ═══════════════════════ -->
 
 <table>
 <tr>
 <td width="60">
 
 ```
-M-03
+M-06
 ```
 
 </td>
@@ -315,7 +440,7 @@ M-03
 </td>
 <td width="100" align="right">
 
-`// LIVE`
+`// BUILT`
 
 </td>
 </tr>
@@ -337,20 +462,19 @@ M-03
 
 `React · TailwindCSS · Gemini AI · TMDB API · Node.js · Express · MongoDB · Appwrite`
 
-🔗 **Live:** [moviemoodai.vercel.app](https://moviemoodai.vercel.app/)
 
 </details>
 
 <br>
 
-<!-- ═══════════════════════ MISSION 04: SOCKETTALK ═══════════════════════ -->
+<!-- ═══════════════════════ MISSION 07: SOCKETTALK ═══════════════════════ -->
 
 <table>
 <tr>
 <td width="60">
 
 ```
-M-04
+M-07
 ```
 
 </td>
@@ -361,7 +485,7 @@ M-04
 </td>
 <td width="100" align="right">
 
-`// LIVE`
+`// BUILT`
 
 </td>
 </tr>
@@ -383,20 +507,19 @@ M-04
 
 `React 19 · Socket.IO · Zustand · DaisyUI · Node.js · Express · MongoDB · Cloudinary`
 
-🔗 **Live:** [sockettalk.vercel.app](https://sockettalk.vercel.app)
 
 </details>
 
 <br>
 
-<!-- ═══════════════════════ MISSION 05: NOTESCRIPT ═══════════════════════ -->
+<!-- ═══════════════════════ MISSION 08: NOTESCRIPT ═══════════════════════ -->
 
 <table>
 <tr>
 <td width="60">
 
 ```
-M-05
+M-08
 ```
 
 </td>
@@ -407,7 +530,7 @@ M-05
 </td>
 <td width="100" align="right">
 
-`// LIVE`
+`// BUILT`
 
 </td>
 </tr>
@@ -421,20 +544,19 @@ M-05
 
 `React 18 · Vite · Tiptap · TailwindCSS · shadcn/ui · Zustand · Node.js · Express · MongoDB · JWT`
 
-🔗 **Live:** [notescript.vercel.app](https://notescript.vercel.app)
 
 </details>
 
 <br>
 
-<!-- ═══════════════════════ MISSION 06: CODEBIN ═══════════════════════ -->
+<!-- ═══════════════════════ MISSION 09: CODEBIN ═══════════════════════ -->
 
 <table>
 <tr>
 <td width="60">
 
 ```
-M-06
+M-09
 ```
 
 </td>
@@ -445,7 +567,7 @@ M-06
 </td>
 <td width="100" align="right">
 
-`// LIVE`
+`// BUILT`
 
 </td>
 </tr>
@@ -459,7 +581,6 @@ M-06
 
 `React 19 · CodeMirror · TailwindCSS · Zustand · Node.js · Express · MongoDB · JWT · Zod`
 
-🔗 **Live:** [thecodebin.vercel.app](https://thecodebin.vercel.app)
 
 </details>
 
