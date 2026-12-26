@@ -23,7 +23,7 @@
 ║   C O D E C H A O S   T E R M I N A L   v 3 . 0                              ║
 ║   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━                  ║
 ║   > Santoryu Protocol Active                                                 ║
-║   > Systems Architect · Full Stack Developer · B.Tech CSE                    ║
+║   > SDE Intern @ Kratya · Full-Stack AI Engineer · B.Tech CSE                ║
 ║   > Connection established.                                                  ║
 ║                                                                              ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
@@ -37,7 +37,7 @@
 <br>
 
 <!-- QUICK BADGES -->
-[![Portfolio](https://img.shields.io/badge/🌐_KARTIK.LIVE-0a0a0a?style=for-the-badge&logo=vercel&logoColor=00FFA2)](https://kartik.live)
+[![Portfolio](https://img.shields.io/badge/🌐_KARTIKPY.VERCEL.APP-0a0a0a?style=for-the-badge&logo=vercel&logoColor=00FFA2)](https://kartikpy.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/in%2Fkartik--py-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=00FFA2)](https://www.linkedin.com/in/kartik-py/)
 [![Twitter](https://img.shields.io/badge/@Kartik__py-0a0a0a?style=for-the-badge&logo=x&logoColor=00FFA2)](https://twitter.com/Kartik_py)
 [![Instagram](https://img.shields.io/badge/krtk.py-0a0a0a?style=for-the-badge&logo=instagram&logoColor=00FFA2)](https://www.instagram.com/krtk.py/)
@@ -54,12 +54,13 @@
 
 kartik@codechaos
 ─────────────────────
- OS       → Full Stack Developer
+ OS       → Full-Stack AI Engineer
+ Role     → SDE Intern @ Kratya (May 2026–now)
  Host     → Lovely Professional University
  Kernel   → B.Tech CSE (2023–2027)
- CGPA     → 8.38 / 10.0
+ CGPA     → 8.31 / 10.0
  Uptime   → 3+ years building
- Shell    → React + Node.js + TypeScript
+ Shell    → TypeScript · NestJS · Python · FastAPI · React
  DE       → VS Code × Zed
  Theme    → Dark Mode (always.)
  Protocol → Santoryu
@@ -191,7 +192,7 @@ M-01
 </tr>
 </table>
 
-> **The big one.** A production-grade ecosystem unifying a Chrome Extension, Web Dashboard, and microservices backend across 4 competitive coding platforms.
+> **The big one.** A Chrome extension, web dashboard and event-driven Node.js backend that capture your LeetCode solutions, write AI notes with Gemini and commit them to GitHub.
 
 <details>
 <summary><b>⟩ <code>cat mission_brief.log</code></b> — click to expand systems architecture</summary>
@@ -224,7 +225,7 @@ M-01
 │                   │    MongoDB + Redis (Data + Sessions)      │     │
 │                   └───────────────────────────────────────────┘     │
 │                                                                     │
-│   PLATFORMS:  LeetCode · GeeksforGeeks · Codeforces · TUF           │
+│   CAPTURE:    LeetCode (Chrome extension, Manifest V3)              │
 │   FEATURES:   One-click save · AI notes · Streak tracking           │
 │               Sharable sheets · Leaderboards · Gamification         │
 │                                                                     │
@@ -241,8 +242,8 @@ M-01
 | **Microservices** | AI Processing (Gemini) · GitHub Sync · Event Workers |
 | **Message Queue** | RabbitMQ · Outbox Pattern · DLQ · Retry Policies |
 | **Data Layer** | MongoDB · Mongoose · Redis (sessions/tokens) |
-| **Observability** | Centralized Logging · Metrics Dashboards |
-| **Deployment** | Docker · CI/CD Pipelines |
+| **Observability** | Prometheus metrics (`/metrics`) |
+| **Local infra** | Docker Compose (MongoDB, Redis, RabbitMQ) |
 
 </details>
 
@@ -494,7 +495,7 @@ M-06
 │                                                     │
 │   ⚡  OPEN FOR COLLABORATIONS & OPPORTUNITIES  ⚡  │
 │                                                     │
-│   🌐  kartik.live          — portfolio / terminal   │
+│   🌐  kartikpy.vercel.app  — portfolio              │
 │   💼  in/kartik-py         — linkedin               │
 │   🐦  @Kartik_py           — x (twitter)            │
 │   📸  krtk.py              — instagram              │
