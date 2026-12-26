@@ -169,7 +169,7 @@ kartik@codechaos
 
 <br>
 
-<!-- ═══════════════════════ MISSION 01: CLAUDE WATCH ═══════════════════════ -->
+<!-- ═══════════════════════ MISSION 01: WRISTLINE ═══════════════════════ -->
 
 <table>
 <tr>
@@ -182,7 +182,7 @@ M-01
 </td>
 <td>
 
-### ⌚ [Claude Watch](https://github.com/kartik-py12/claude-watch) — *Claude Code on your wrist*
+### ⌚ [Wristline](https://github.com/kartik-py12/claude-watch) — *Claude Code on your wrist*
 
 </td>
 <td width="120" align="right">
